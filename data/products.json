@@ -1,0 +1,597 @@
+[
+ {
+  "id": 1,
+  "imgs": [
+   "p01-1.jpg",
+   "p01-2.jpg",
+   "p01-3.jpg",
+   "p01-4.jpg",
+   "p01-5.jpg"
+  ],
+  "cats": [
+   "kettle",
+   "metal"
+  ],
+  "price": 189000,
+  "old": 229000,
+  "rating": 4.6,
+  "isNew": false,
+  "pop": 95,
+  "kind": "kettle",
+  "name": {
+   "uz": "Classic po'lat elektr choynak",
+   "ru": "Стальной электрочайник Classic",
+   "en": "Classic Steel Electric Kettle"
+  },
+  "src": [
+   3,
+   4,
+   5,
+   1,
+   9
+  ]
+ },
+ {
+  "id": 2,
+  "imgs": [
+   "p02-1.jpg"
+  ],
+  "cats": [
+   "kettle"
+  ],
+  "price": 259000,
+  "old": null,
+  "rating": 4.5,
+  "isNew": false,
+  "pop": 60,
+  "kind": "kettle",
+  "name": {
+   "uz": "Ruby qizil elektr choynak",
+   "ru": "Электрочайник Ruby красный",
+   "en": "Ruby Red Electric Kettle"
+  },
+  "src": [
+   2
+  ]
+ },
+ {
+  "id": 3,
+  "imgs": [
+   "p03-1.jpg"
+  ],
+  "cats": [
+   "kettle"
+  ],
+  "price": 329000,
+  "old": null,
+  "rating": 4.7,
+  "isNew": false,
+  "pop": 70,
+  "kind": "kettle",
+  "name": {
+   "uz": "Aero oq-kulrang elektr choynak",
+   "ru": "Электрочайник Aero бело-серый",
+   "en": "Aero White-Grey Electric Kettle"
+  },
+  "src": [
+   6
+  ]
+ },
+ {
+  "id": 4,
+  "imgs": [
+   "p04-1.jpg"
+  ],
+  "cats": [
+   "kettle"
+  ],
+  "price": 299000,
+  "old": 349000,
+  "rating": 4.8,
+  "isNew": false,
+  "pop": 88,
+  "kind": "kettle",
+  "name": {
+   "uz": "Pure White elektr choynak",
+   "ru": "Электрочайник Pure White",
+   "en": "Pure White Electric Kettle"
+  },
+  "src": [
+   7
+  ]
+ },
+ {
+  "id": 5,
+  "imgs": [
+   "p05-1.jpg"
+  ],
+  "cats": [
+   "kettle",
+   "glass",
+   "premium"
+  ],
+  "price": 459000,
+  "old": null,
+  "rating": 4.9,
+  "isNew": true,
+  "pop": 92,
+  "kind": "glass",
+  "name": {
+   "uz": "Crystal shisha elektr choynak",
+   "ru": "Стеклянный электрочайник Crystal",
+   "en": "Crystal Glass Electric Kettle"
+  },
+  "src": [
+   8
+  ]
+ },
+ {
+  "id": 6,
+  "imgs": [
+   "p06-1.jpg"
+  ],
+  "cats": [
+   "sport",
+   "premium"
+  ],
+  "price": 139000,
+  "old": null,
+  "rating": 4.6,
+  "isNew": false,
+  "pop": 65,
+  "kind": "bottle",
+  "name": {
+   "uz": "Marble Night termo idish",
+   "ru": "Термобутылка Marble Night",
+   "en": "Marble Night Insulated Bottle"
+  },
+  "src": [
+   10
+  ]
+ },
+ {
+  "id": 7,
+  "imgs": [
+   "p07-1.jpg"
+  ],
+  "cats": [
+   "sport"
+  ],
+  "price": 129000,
+  "old": null,
+  "rating": 4.4,
+  "isNew": false,
+  "pop": 50,
+  "kind": "bottle",
+  "name": {
+   "uz": "Navy Loop suv idishi",
+   "ru": "Бутылка Navy Loop",
+   "en": "Navy Loop Water Bottle"
+  },
+  "src": [
+   11
+  ]
+ },
+ {
+  "id": 8,
+  "imgs": [
+   "p08-1.jpg"
+  ],
+  "cats": [
+   "thermos",
+   "premium"
+  ],
+  "price": 219000,
+  "old": null,
+  "rating": 4.7,
+  "isNew": false,
+  "pop": 72,
+  "kind": "thermos",
+  "name": {
+   "uz": "Copper Flask termos",
+   "ru": "Термос Copper Flask",
+   "en": "Copper Flask Thermos"
+  },
+  "src": [
+   12
+  ]
+ },
+ {
+  "id": 9,
+  "imgs": [
+   "p09-1.jpg"
+  ],
+  "cats": [
+   "sport"
+  ],
+  "price": 119000,
+  "old": null,
+  "rating": 4.5,
+  "isNew": false,
+  "pop": 58,
+  "kind": "bottle",
+  "name": {
+   "uz": "Forest Green suv idishi",
+   "ru": "Бутылка Forest Green",
+   "en": "Forest Green Water Bottle"
+  },
+  "src": [
+   13
+  ]
+ },
+ {
+  "id": 10,
+  "imgs": [
+   "p10-1.jpg"
+  ],
+  "cats": [
+   "sport"
+  ],
+  "price": 109000,
+  "old": 129000,
+  "rating": 4.5,
+  "isNew": false,
+  "pop": 61,
+  "kind": "bottle",
+  "name": {
+   "uz": "Ocean Blue suv idishi",
+   "ru": "Бутылка Ocean Blue",
+   "en": "Ocean Blue Water Bottle"
+  },
+  "src": [
+   14
+  ]
+ },
+ {
+  "id": 11,
+  "imgs": [
+   "p11-1.jpg"
+  ],
+  "cats": [
+   "sport"
+  ],
+  "price": 99000,
+  "old": null,
+  "rating": 4.3,
+  "isNew": false,
+  "pop": 45,
+  "kind": "bottle",
+  "name": {
+   "uz": "Slate Grey suv idishi",
+   "ru": "Бутылка Slate Grey",
+   "en": "Slate Grey Water Bottle"
+  },
+  "src": [
+   15
+  ]
+ },
+ {
+  "id": 12,
+  "imgs": [
+   "p12-1.jpg"
+  ],
+  "cats": [
+   "thermos"
+  ],
+  "price": 169000,
+  "old": null,
+  "rating": 4.4,
+  "isNew": false,
+  "pop": 48,
+  "kind": "thermos",
+  "name": {
+   "uz": "Steel Carafe termos-ko'za",
+   "ru": "Термос-кувшин Steel Carafe",
+   "en": "Steel Carafe Thermos Jug"
+  },
+  "src": [
+   16
+  ]
+ },
+ {
+  "id": 13,
+  "imgs": [
+   "p13-1.jpg"
+  ],
+  "cats": [
+   "kids",
+   "thermos"
+  ],
+  "price": 99000,
+  "old": null,
+  "rating": 4.5,
+  "isNew": false,
+  "pop": 55,
+  "kind": "kids",
+  "name": {
+   "uz": "Lime bolalar termosi",
+   "ru": "Детский термос Lime",
+   "en": "Lime Kids Thermos"
+  },
+  "src": [
+   17
+  ]
+ },
+ {
+  "id": 14,
+  "imgs": [
+   "p14-1.jpg"
+  ],
+  "cats": [
+   "kids"
+  ],
+  "price": 129000,
+  "old": null,
+  "rating": 4.8,
+  "isNew": false,
+  "pop": 85,
+  "kind": "kids",
+  "name": {
+   "uz": "Pink Bear bolalar idishi",
+   "ru": "Детская бутылка Pink Bear",
+   "en": "Pink Bear Kids Bottle"
+  },
+  "src": [
+   18
+  ]
+ },
+ {
+  "id": 15,
+  "imgs": [
+   "p15-1.jpg"
+  ],
+  "cats": [
+   "kids"
+  ],
+  "price": 119000,
+  "old": null,
+  "rating": 4.6,
+  "isNew": false,
+  "pop": 66,
+  "kind": "kids",
+  "name": {
+   "uz": "Hero bolalar idishi",
+   "ru": "Детская бутылка Hero",
+   "en": "Hero Kids Bottle"
+  },
+  "src": [
+   20
+  ]
+ },
+ {
+  "id": 16,
+  "imgs": [
+   "p16-1.jpg"
+  ],
+  "cats": [
+   "tumbler"
+  ],
+  "price": 149000,
+  "old": null,
+  "rating": 4.6,
+  "isNew": true,
+  "pop": 74,
+  "kind": "tumbler",
+  "name": {
+   "uz": "Twilight termokrujka",
+   "ru": "Термокружка Twilight",
+   "en": "Twilight Tumbler"
+  },
+  "src": [
+   19
+  ]
+ },
+ {
+  "id": 17,
+  "imgs": [
+   "p17-1.jpg"
+  ],
+  "cats": [
+   "tumbler"
+  ],
+  "price": 149000,
+  "old": null,
+  "rating": 4.6,
+  "isNew": false,
+  "pop": 68,
+  "kind": "tumbler",
+  "name": {
+   "uz": "Aqua termokrujka",
+   "ru": "Термокружка Aqua",
+   "en": "Aqua Tumbler"
+  },
+  "src": [
+   22
+  ]
+ },
+ {
+  "id": 18,
+  "imgs": [
+   "p18-1.jpg"
+  ],
+  "cats": [
+   "thermos",
+   "premium"
+  ],
+  "price": 199000,
+  "old": null,
+  "rating": 4.8,
+  "isNew": true,
+  "pop": 80,
+  "kind": "thermos",
+  "name": {
+   "uz": "Slim Navy termos (sovg'a paketi bilan)",
+   "ru": "Термос Slim Navy (с подарочным пакетом)",
+   "en": "Slim Navy Thermos (with gift bag)"
+  },
+  "src": [
+   23
+  ]
+ },
+ {
+  "id": 19,
+  "imgs": [
+   "p19-1.jpg"
+  ],
+  "cats": [
+   "thermos"
+  ],
+  "price": 249000,
+  "old": 289000,
+  "rating": 4.7,
+  "isNew": false,
+  "pop": 77,
+  "kind": "thermos",
+  "name": {
+   "uz": "Family 2 litrlik termos",
+   "ru": "Семейный термос 2 л",
+   "en": "Family 2 L Thermos"
+  },
+  "src": [
+   21
+  ]
+ },
+ {
+  "id": 20,
+  "imgs": [
+   "p20-1.jpg",
+   "p20-2.jpg"
+  ],
+  "cats": [
+   "sport"
+  ],
+  "price": 89000,
+  "old": null,
+  "rating": 4.3,
+  "isNew": false,
+  "pop": 40,
+  "kind": "glassbottle",
+  "name": {
+   "uz": "Frost shisha idish",
+   "ru": "Стеклянная бутылка Frost",
+   "en": "Frost Glass Bottle"
+  },
+  "src": [
+   24,
+   25
+  ]
+ },
+ {
+  "id": 21,
+  "imgs": [
+   "p21-1.jpg"
+  ],
+  "cats": [
+   "tumbler"
+  ],
+  "price": 159000,
+  "old": null,
+  "rating": 4.5,
+  "isNew": false,
+  "pop": 52,
+  "kind": "tumbler",
+  "name": {
+   "uz": "Click-Lid termokrujka",
+   "ru": "Термокружка Click-Lid",
+   "en": "Click-Lid Tumbler"
+  },
+  "src": [
+   26
+  ]
+ },
+ {
+  "id": 22,
+  "imgs": [
+   "p22-1.jpg"
+  ],
+  "cats": [
+   "tumbler"
+  ],
+  "price": 139000,
+  "old": 169000,
+  "rating": 4.7,
+  "isNew": false,
+  "pop": 90,
+  "kind": "tumbler",
+  "name": {
+   "uz": "Coffee Go termokrujka",
+   "ru": "Термокружка Coffee Go",
+   "en": "Coffee Go Tumbler"
+  },
+  "src": [
+   28
+  ]
+ },
+ {
+  "id": 23,
+  "imgs": [
+   "p23-1.jpg"
+  ],
+  "cats": [
+   "thermos",
+   "premium"
+  ],
+  "price": 389000,
+  "old": null,
+  "rating": 4.9,
+  "isNew": true,
+  "pop": 63,
+  "kind": "thermos",
+  "name": {
+   "uz": "Royal Copper termos-ko'za",
+   "ru": "Термос-кувшин Royal Copper",
+   "en": "Royal Copper Thermos Jug"
+  },
+  "src": [
+   27
+  ]
+ },
+ {
+  "id": 24,
+  "imgs": [
+   "p24-1.jpg",
+   "p24-2.jpg"
+  ],
+  "cats": [
+   "tumbler"
+  ],
+  "price": 169000,
+  "old": null,
+  "rating": 4.7,
+  "isNew": false,
+  "pop": 82,
+  "kind": "tumbler",
+  "name": {
+   "uz": "Café termokrujka",
+   "ru": "Термокружка Café",
+   "en": "Café Tumbler"
+  },
+  "src": [
+   29,
+   30
+  ]
+ },
+ {
+  "id": 25,
+  "imgs": [
+   "p25-1.jpg"
+  ],
+  "cats": [
+   "tumbler"
+  ],
+  "price": 219000,
+  "old": null,
+  "rating": 4.8,
+  "isNew": true,
+  "pop": 71,
+  "kind": "tumbler",
+  "name": {
+   "uz": "Grand dastali termokrujka",
+   "ru": "Большая кружка Grand с ручкой",
+   "en": "Grand Handle Mug"
+  },
+  "src": [
+   31
+  ]
+ }
+]

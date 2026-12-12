@@ -1,0 +1,1 @@
+{ "name": "thermora-store", "version": "1.0.0", "private": true, "description": "THERMORA internet-do'koni (HTML/CSS/JS + Vercel Serverless)", "engines": { "node": ">=18" } }
